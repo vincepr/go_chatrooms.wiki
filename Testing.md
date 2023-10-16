@@ -1,0 +1,1 @@
+Testing how the default wiki gets implemented
